@@ -17,7 +17,7 @@ AI tools can sound confident while citing papers that do not support the claim. 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q([Question]) --> S[Search]
     S --> C[Critic]
     C --> R{Reflection:<br/>enough evidence?}
