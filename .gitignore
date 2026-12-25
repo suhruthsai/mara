@@ -1,10 +1,10 @@
 __pycache__/
 *.py[cod]
 .venv/
-.env
-.env.local
+.env*
 data/chroma/
 node_modules/
 .next/
 *.tsbuildinfo
 .pytest_cache/
+next-env.d.ts

@@ -85,7 +85,12 @@ git clone https://github.com/suhruthsai/mara.git
 cd mara
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.lock.txt
-copy .env.example .env          # then paste your key into .env
+```
+
+Create a file named `.env` in the `mara` folder with your key. Git ignores this file, so your key stays on your computer.
+
+```
+GROQ_API_KEY=your-key-here
 ```
 
 Build the search index once. The papers are already in the repository.
@@ -111,7 +116,7 @@ npm run dev
 
 Open http://localhost:3000. The backend only accepts the website on port 3000. To use another port, set `ALLOWED_ORIGINS` in `.env`.
 
-On macOS or Linux, use `.venv/bin/python` and `cp` instead.
+On macOS or Linux, use `.venv/bin/python` instead.
 
 ## Test and measure
 
