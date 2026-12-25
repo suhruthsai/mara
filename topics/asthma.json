@@ -1,0 +1,141 @@
+{
+  "id": "asthma",
+  "name": "Asthma treatment",
+  "condition": "asthma",
+  "placeholder": "Ask about an inhaler, tablet, injection or exercise",
+  "scope": "Treatment of asthma in adults and children: inhalers, tablets, biologic medicines, breathing exercises, trigger avoidance and self-management, including their benefits and side effects.",
+  "base_query": "TITLE:asthma AND OPEN_ACCESS:y AND LICENSE:\"cc by\" AND HAS_ABSTRACT:y AND LANG:eng AND PUB_YEAR:[2012 TO 2026]",
+  "groups": [
+    {
+      "name": "Inhaled steroids",
+      "quota": 85,
+      "query": "(TITLE:\"inhaled corticosteroid\" OR TITLE:\"inhaled corticosteroids\" OR TITLE:budesonide OR TITLE:fluticasone OR TITLE:beclomethasone OR TITLE:mometasone OR TITLE:ciclesonide)"
+    },
+    {
+      "name": "Reliever and combination inhalers",
+      "quota": 65,
+      "query": "(TITLE:formoterol OR TITLE:salbutamol OR TITLE:albuterol OR TITLE:salmeterol OR TITLE:vilanterol OR TITLE:\"beta-agonist\" OR TITLE:\"as-needed\" OR TITLE:reliever OR TITLE:bronchodilator OR TITLE:\"maintenance and reliever\")"
+    },
+    {
+      "name": "Biologic medicines",
+      "quota": 110,
+      "query": "(TITLE:omalizumab OR TITLE:mepolizumab OR TITLE:benralizumab OR TITLE:dupilumab OR TITLE:tezepelumab OR TITLE:reslizumab OR TITLE:biologic OR TITLE:biologics OR TITLE:monoclonal)"
+    },
+    {
+      "name": "Tiotropium, montelukast and other tablets",
+      "quota": 60,
+      "query": "(TITLE:tiotropium OR TITLE:montelukast OR TITLE:leukotriene OR TITLE:azithromycin OR TITLE:theophylline OR TITLE:macrolide OR TITLE:macrolides OR TITLE:prednisolone OR TITLE:prednisone OR TITLE:dexamethasone OR TITLE:\"oral corticosteroids\")"
+    },
+    {
+      "name": "Breathing, exercise and weight",
+      "quota": 80,
+      "query": "(TITLE:breathing OR TITLE:exercise OR TITLE:\"physical activity\" OR TITLE:yoga OR TITLE:\"weight loss\" OR TITLE:rehabilitation OR TITLE:\"physical training\")"
+    },
+    {
+      "name": "Self-management and triggers",
+      "quota": 100,
+      "query": "(TITLE:\"self-management\" OR TITLE:adherence OR TITLE:education OR TITLE:\"inhaler technique\" OR TITLE:allergen OR TITLE:immunotherapy OR TITLE:\"house dust mite\" OR TITLE:\"vitamin D\" OR TITLE:telehealth OR TITLE:\"mobile app\" OR TITLE:\"action plan\")"
+    }
+  ],
+  "examples": [
+    "Can biologic medicines help people stop steroid tablets?",
+    "Do breathing exercises help with asthma?",
+    "What is the best treatment for type 2 diabetes?"
+  ],
+  "synonyms": {
+    "ventolin|proventil|blue inhalers?|rescue inhalers?|reliever inhalers?": "salbutamol albuterol short-acting beta-agonist",
+    "symbicort": "budesonide formoterol",
+    "advair|seretide": "fluticasone salmeterol",
+    "flovent|flixotide": "fluticasone propionate",
+    "pulmicort": "budesonide",
+    "qvar|clenil": "beclomethasone",
+    "breo|relvar": "fluticasone furoate vilanterol",
+    "singulair": "montelukast",
+    "spiriva": "tiotropium",
+    "xolair": "omalizumab",
+    "nucala": "mepolizumab",
+    "fasenra": "benralizumab",
+    "dupixent": "dupilumab",
+    "tezspire": "tezepelumab",
+    "steroid inhalers?|preventer inhalers?|brown inhalers?|preventers?": "inhaled corticosteroids",
+    "steroid (?:tablets?|pills?)": "oral corticosteroids prednisolone",
+    "(?:one|single) inhaler": "maintenance and reliever therapy",
+    "antibody injections?|asthma injections?|asthma jabs?": "biologic monoclonal antibody",
+    "asthma attacks?|attacks?|flare-?ups?": "exacerbations",
+    "wheez(?:e|ing|y)": "bronchoconstriction symptoms",
+    "breathless(?:ness)?|short(?:ness)? of breath": "dyspnoea",
+    "kids?|child(?:ren)?": "paediatric pediatric",
+    "dust mites?": "house dust mite allergen",
+    "allergy (?:shots?|jabs?|drops?)": "allergen immunotherapy",
+    "sunshine vitamin": "vitamin D",
+    "work(?:ing)? out|sports?": "exercise training",
+    "over-?weight|losing weight": "obesity weight loss",
+    "phone apps?|apps?": "mobile health digital",
+    "using (?:an |the |their )?inhalers? (?:properly|correctly)": "inhaler technique",
+    "forget(?:ting)?|skip(?:ping)?": "adherence",
+    "grow(?:th|ing)?|height": "growth height",
+    "thrush": "oral candidiasis",
+    "hoarse(?:ness)?": "dysphonia",
+    "antibiotics?": "azithromycin macrolide",
+    "mood|depress(?:ion|ed)": "neuropsychiatric depression",
+    "pregnan(?:t|cy)": "pregnancy maternal"
+  },
+  "topic_words": "asthma(?:tics?)?",
+  "suggestions": [
+    {
+      "when": "",
+      "questions": [
+        "Does regular exercise improve asthma control?",
+        "Which injection works best for severe asthma?",
+        "Is using too much reliever inhaler dangerous?"
+      ]
+    },
+    {
+      "when": "inhalers?|puffers?|(?:inhaled |inhaler )?(?:cortico)?steroids?(?: inhalers?)?|preventers?|budesonide|fluticasone",
+      "questions": [
+        "Do steroid inhalers stop children growing?",
+        "Can one inhaler be used for both daily treatment and relief?",
+        "Does teaching people how to use their inhaler properly help?"
+      ]
+    },
+    {
+      "when": "salbutamol|albuterol|ventolin|(?:blue|reliever|rescue) inhalers?|relievers?|formoterol",
+      "questions": [
+        "Is using too much reliever inhaler dangerous?",
+        "Is a combined steroid and reliever inhaler better than a blue inhaler for mild asthma?",
+        "Does adding ipratropium to salbutamol help children?"
+      ]
+    },
+    {
+      "when": "biologics?|injections?|(?:oma|mepo|benra|dupi|tezepe|res)lizumab|omalizumab|dupilumab|tezepelumab|xolair|nucala|fasenra|dupixent|tezspire",
+      "questions": [
+        "Which injection works best for severe asthma?",
+        "Can injections help people come off steroid tablets?",
+        "Does Xolair keep working over the long term?"
+      ]
+    },
+    {
+      "when": "montelukast|singulair|tablets?|(?:oral |steroid )tablets?|antibiotics?|prednis(?:olo)?ne",
+      "questions": [
+        "Does Singulair cause side effects in children?",
+        "What harm can long-term steroid tablets do?",
+        "Do antibiotics help with asthma?"
+      ]
+    },
+    {
+      "when": "exercises?|breathing(?: exercises?)?|buteyko|weight loss|physical activity",
+      "questions": [
+        "Does regular exercise improve asthma control?",
+        "Does the Buteyko method work?"
+      ]
+    },
+    {
+      "when": "self-?management|adherence|education|vitamin d|apps?",
+      "questions": [
+        "Do phone apps help people manage asthma?",
+        "Does vitamin D prevent asthma attacks?",
+        "What helps kids remember to take their preventer?"
+      ]
+    }
+  ]
+}

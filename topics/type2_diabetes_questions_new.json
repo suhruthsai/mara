@@ -1,0 +1,22 @@
+[
+ {"id": "n01", "type": "answerable", "question": "Does Ozempic help people lose weight?", "relevant": ["PMC11763288", "PMC6617813", "PMC11970626", "PMC9532334"]},
+ {"id": "n02", "type": "answerable", "question": "Is Mounjaro better than Ozempic?", "relevant": ["PMC11153294", "PMC11970626"]},
+ {"id": "n03", "type": "answerable", "question": "Do Jardiance-type drugs help when the heart is weak?", "relevant": ["PMC7864599", "PMC6075881", "PMC7594536", "PMC10825241", "PMC8817537", "PMC11161924", "PMC7685099", "PMC12185272", "PMC12843294", "PMC8572881", "PMC7843571", "PMC8952302", "PMC10765518"]},
+ {"id": "n04", "type": "answerable", "question": "Do weight loss injections cause an abnormal heart rhythm?", "relevant": ["PMC9403613", "PMC9791739"]},
+ {"id": "n05", "type": "answerable", "question": "Do flozins make old people lose muscle?", "relevant": ["PMC10351980", "PMC9636471", "PMC13461395", "PMC10541228"]},
+ {"id": "n06", "type": "answerable", "question": "Do flozins cause thrush or water infections?", "relevant": ["PMC5460243", "PMC12549203"]},
+ {"id": "n07", "type": "answerable", "question": "Does metformin upset your tummy?", "relevant": ["PMC9524196", "PMC9996666", "PMC11440709", "PMC9797791", "PMC9714661"]},
+ {"id": "n08", "type": "answerable", "question": "Does metformin change thyroid hormone levels?", "relevant": ["PMC10618453"]},
+ {"id": "n09", "type": "answerable", "question": "Did metformin help people in hospital with coronavirus?", "relevant": ["PMC9949644", "PMC8973653", "PMC8646242"]},
+ {"id": "n10", "type": "answerable", "question": "Can gliptins cause broken bones?", "relevant": ["PMC9285982", "PMC5716604", "PMC11502341", "PMC5433032"]},
+ {"id": "n11", "type": "answerable", "question": "Are gliptins safe if you have bad kidneys?", "relevant": ["PMC4216116", "PMC9009659", "PMC8902651"]},
+ {"id": "n12", "type": "answerable", "question": "Do gliptins slow down dementia?", "relevant": ["PMC8099814", "PMC10712048", "PMC11490655", "PMC7141309", "PMC6352270", "PMC8120263"]},
+ {"id": "n13", "type": "answerable", "question": "Does Actos help a fatty liver?", "relevant": ["PMC3425807", "PMC8115121", "PMC10091905", "PMC10250100", "PMC13574646", "PMC7019437"]},
+ {"id": "n14", "type": "answerable", "question": "Does Lantus work as well as Tresiba?", "relevant": ["PMC7054369", "PMC5070831", "PMC3579236", "PMC10836592", "PMC4269648", "PMC6618254"]},
+ {"id": "n15", "type": "answerable", "question": "Does working out improve memory in older diabetics?", "relevant": ["PMC9096085", "PMC5776769", "PMC7224461", "PMC12022206"]},
+ {"id": "n16", "type": "answerable", "question": "Does working out make blood vessels healthier?", "relevant": ["PMC5930739", "PMC3504024", "PMC11002232", "PMC10534066", "PMC5840787", "PMC4759041"]},
+ {"id": "n17", "type": "answerable", "question": "Does stomach stapling cure diabetes?", "relevant": ["PMC4297287", "PMC10222088", "PMC9945737", "PMC8490229", "PMC13218940", "PMC6867594", "PMC6761227", "PMC5018032", "PMC9598002", "PMC7920883", "PMC4055665", "PMC3736516"]},
+ {"id": "n18", "type": "answerable", "question": "Does eating more roughage help people with diabetes?", "relevant": ["PMC4472947", "PMC9922700", "PMC8228854"]},
+ {"id": "n19", "type": "answerable", "question": "Does going vegan help with diabetes?", "relevant": ["PMC10548756", "PMC8235036", "PMC4907448", "PMC11540868", "PMC4890770"]},
+ {"id": "n20", "type": "answerable", "question": "Does a low sugar-spike diet lower average blood sugar?", "relevant": ["PMC6627334", "PMC5872791", "PMC8838655", "PMC7019781", "PMC10118866"]}
+]

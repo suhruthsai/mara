@@ -1,0 +1,34 @@
+{
+  "question": "Do SGLT2 inhibitors help people whose heart is failing?",
+  "saved": "2026-12-25",
+  "sentence": {
+    "text": "Starting SGLT2 inhibitors in patients hospitalized for acute heart failure lowers the risk of rehospitalization and improves patient‑reported outcomes without a clear increase in adverse effects.",
+    "verdict": "supported",
+    "reason": "Shows reduced rehospitalization, better patient-reported outcomes, no rise in adverse effects.",
+    "sources": [
+      "PMC8817537-10"
+    ],
+    "quotes": [
+      {
+        "source": "PMC8817537-10",
+        "text": "Initiation of SGLT2 inhibitors in patients hospitalized for AHF before discharge or shortly after (within 3 days of discharge) resulted in a reduction in the risk of rehospitalization and improved patient-reported outcomes with no apparent increase in the risk of adverse effects."
+      }
+    ]
+  },
+  "passage": {
+    "id": "PMC8817537-10",
+    "paper_id": "PMC8817537",
+    "section": "Conclusion",
+    "text": "Initiation of SGLT2 inhibitors in patients hospitalized for AHF before discharge or shortly after (within 3 days of discharge) resulted in a reduction in the risk of rehospitalization and improved patient-reported outcomes with no apparent increase in the risk of adverse effects.",
+    "similarity": 0.824,
+    "title": "Efficacy and safety of sodium-glucose cotransporter 2 inhibitors initiation in patients with acute heart failure, with and without type 2 diabetes: a systematic review and meta-analysis",
+    "year": 2022,
+    "journal": "Cardiovascular diabetology",
+    "url": "https://europepmc.org/article/PMC/PMC8817537",
+    "authors": "Salah HM, Al'Aref SJ, Khan MS, Al-Hawwas M, Vallurupalli S, Mehta JL, Mounsey JP, Greene SJ, McGuire DK, Lopes RD, Fudim M.",
+    "study_type": "Systematic review",
+    "sample_size": null,
+    "grade": 4,
+    "grade_label": "Strong"
+  }
+}

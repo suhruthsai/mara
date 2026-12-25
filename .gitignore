@@ -1,25 +1,10 @@
-# Python
 __pycache__/
 *.py[cod]
 .venv/
-venv/
-
-# Secrets
 .env
-*.env.local.bak
-
-# Vector store data
-chroma_db/
-
-# Node / Next.js
+.env.local
+data/chroma/
 node_modules/
 .next/
-out/
 *.tsbuildinfo
-next-env.d.ts
-
-# OS / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+.pytest_cache/

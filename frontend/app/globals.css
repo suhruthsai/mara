@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #f4f7f8;
+  --color-card: #ffffff;
+  --color-ink: #14262e;
+  --color-soft: #52666f;
+  --color-line: #d5dfe3;
+  --color-brand: #0b5f73;
+  --color-tint: #e3f0f3;
+  --color-partly: #8a5300;
+  --color-partly-tint: #fdf1dc;
+  --color-bad: #a3282d;
+  --color-mark: #ffe58a;
+  --font-read: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+}
+
+body { background: var(--color-page); color: var(--color-ink); }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

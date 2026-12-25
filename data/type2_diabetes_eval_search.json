@@ -1,0 +1,121 @@
+{
+ "questions": 42,
+ "min_similarity": 0.35,
+ "modes": {
+  "keyword": {
+   "hit_rate": 0.762,
+   "mrr": 0.504,
+   "recall": 0.448,
+   "missed": [
+    "Does metformin protect the heart?",
+    "What stomach problems does metformin cause?",
+    "Can SGLT2 drugs reduce irregular heartbeat?",
+    "How much weight can people lose on GLP-1 drugs?",
+    "Can gliptins be used when kidneys are failing?",
+    "Does using insulin raise bowel cancer risk?",
+    "Does a keto diet help control blood sugar?",
+    "Which eating pattern is best for lowering HbA1c?",
+    "What type of exercise lowers blood sugar the most?",
+    "Can weight loss surgery make diabetes go away?"
+   ]
+  },
+  "semantic": {
+   "hit_rate": 0.976,
+   "mrr": 0.875,
+   "recall": 0.723,
+   "missed": [
+    "Can gliptins be used when kidneys are failing?"
+   ]
+  },
+  "hybrid": {
+   "hit_rate": 0.976,
+   "mrr": 0.767,
+   "recall": 0.662,
+   "missed": [
+    "Can gliptins be used when kidneys are failing?"
+   ]
+  },
+  "hybrid_synonyms": {
+   "hit_rate": 1.0,
+   "mrr": 0.817,
+   "recall": 0.769,
+   "missed": []
+  }
+ },
+ "new_questions": {
+  "questions": 20,
+  "modes": {
+   "keyword": {
+    "hit_rate": 0.5,
+    "mrr": 0.358,
+    "recall": 0.286,
+    "missed": [
+     "Does Ozempic help people lose weight?",
+     "Is Mounjaro better than Ozempic?",
+     "Do weight loss injections cause an abnormal heart rhythm?",
+     "Do flozins cause thrush or water infections?",
+     "Does metformin upset your tummy?",
+     "Are gliptins safe if you have bad kidneys?",
+     "Does Lantus work as well as Tresiba?",
+     "Does stomach stapling cure diabetes?",
+     "Does eating more roughage help people with diabetes?",
+     "Does a low sugar-spike diet lower average blood sugar?"
+    ]
+   },
+   "semantic": {
+    "hit_rate": 0.55,
+    "mrr": 0.454,
+    "recall": 0.33,
+    "missed": [
+     "Does Ozempic help people lose weight?",
+     "Is Mounjaro better than Ozempic?",
+     "Do weight loss injections cause an abnormal heart rhythm?",
+     "Do flozins make old people lose muscle?",
+     "Do flozins cause thrush or water infections?",
+     "Are gliptins safe if you have bad kidneys?",
+     "Does Actos help a fatty liver?",
+     "Does Lantus work as well as Tresiba?",
+     "Does eating more roughage help people with diabetes?"
+    ]
+   },
+   "hybrid": {
+    "hit_rate": 0.6,
+    "mrr": 0.439,
+    "recall": 0.322,
+    "missed": [
+     "Does Ozempic help people lose weight?",
+     "Is Mounjaro better than Ozempic?",
+     "Do weight loss injections cause an abnormal heart rhythm?",
+     "Do flozins make old people lose muscle?",
+     "Do flozins cause thrush or water infections?",
+     "Are gliptins safe if you have bad kidneys?",
+     "Does Lantus work as well as Tresiba?",
+     "Does eating more roughage help people with diabetes?"
+    ]
+   },
+   "hybrid_synonyms": {
+    "hit_rate": 0.95,
+    "mrr": 0.756,
+    "recall": 0.626,
+    "missed": [
+     "Do flozins cause thrush or water infections?"
+    ]
+   }
+  }
+ },
+ "similarity_answerable": [
+  0.504,
+  0.726,
+  0.881
+ ],
+ "similarity_not_in_papers": [
+  0.494,
+  0.61,
+  0.699
+ ],
+ "similarity_off_topic": [
+  0.103,
+  0.258,
+  0.359
+ ]
+}

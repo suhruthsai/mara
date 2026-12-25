@@ -1,0 +1,206 @@
+{
+  "id": "type2_diabetes",
+  "name": "Type 2 diabetes treatment",
+  "condition": "type 2 diabetes",
+  "placeholder": "Ask about a medicine, diet, exercise or surgery",
+  "examples": [
+    "Do SGLT2 inhibitors help people whose heart is failing?",
+    "Is a once-a-week insulin as good as daily insulin?",
+    "What is the best treatment for asthma?"
+  ],
+  "scope": "Treatment of type 2 diabetes in humans: medicines, insulin, diet, exercise, weight loss and surgery, including their benefits and side effects.",
+  "base_query": "TITLE:\"type 2 diabetes\" AND OPEN_ACCESS:y AND LICENSE:\"cc by\" AND HAS_ABSTRACT:y AND LANG:eng AND PUB_YEAR:[2012 TO 2026]",
+  "groups": [
+    {
+      "name": "Metformin",
+      "quota": 180,
+      "query": "TITLE:metformin"
+    },
+    {
+      "name": "SGLT2 inhibitors",
+      "quota": 220,
+      "query": "(TITLE:sglt2 OR TITLE:\"sodium-glucose\" OR TITLE:empagliflozin OR TITLE:dapagliflozin OR TITLE:canagliflozin OR TITLE:ertugliflozin)"
+    },
+    {
+      "name": "GLP-1 medicines",
+      "quota": 220,
+      "query": "(TITLE:\"glp-1\" OR TITLE:\"glucagon-like\" OR TITLE:semaglutide OR TITLE:liraglutide OR TITLE:dulaglutide OR TITLE:exenatide OR TITLE:tirzepatide)"
+    },
+    {
+      "name": "DPP-4 inhibitors",
+      "quota": 140,
+      "query": "(TITLE:\"dpp-4\" OR TITLE:\"dipeptidyl\" OR TITLE:sitagliptin OR TITLE:linagliptin OR TITLE:saxagliptin OR TITLE:vildagliptin OR TITLE:alogliptin)"
+    },
+    {
+      "name": "Insulin",
+      "quota": 130,
+      "query": "(TITLE:\"insulin glargine\" OR TITLE:\"insulin degludec\" OR TITLE:\"basal insulin\" OR TITLE:\"insulin therapy\" OR TITLE:\"insulin treatment\")"
+    },
+    {
+      "name": "Sulfonylureas and pioglitazone",
+      "quota": 90,
+      "query": "(TITLE:sulfonylurea* OR TITLE:glimepiride OR TITLE:gliclazide OR TITLE:pioglitazone OR TITLE:thiazolidinedione*)"
+    },
+    {
+      "name": "Diet",
+      "quota": 200,
+      "query": "(TITLE:diet OR TITLE:dietary OR TITLE:\"low-carbohydrate\" OR TITLE:mediterranean OR TITLE:fasting)"
+    },
+    {
+      "name": "Exercise",
+      "quota": 190,
+      "query": "(TITLE:exercise OR TITLE:\"physical activity\" OR TITLE:\"resistance training\")"
+    },
+    {
+      "name": "Remission, weight loss and surgery",
+      "quota": 130,
+      "query": "(TITLE:remission OR TITLE:\"weight loss\" OR TITLE:bariatric OR TITLE:\"metabolic surgery\")"
+    }
+  ],
+  "synonyms": {
+    "ozempic|wegovy|rybelsus": "semaglutide",
+    "mounjaro|zepbound": "tirzepatide",
+    "victoza|saxenda": "liraglutide",
+    "trulicity": "dulaglutide",
+    "byetta|bydureon": "exenatide",
+    "jardiance": "empagliflozin",
+    "farxiga|forxiga": "dapagliflozin",
+    "invokana": "canagliflozin",
+    "januvia": "sitagliptin",
+    "tradjenta|trajenta": "linagliptin",
+    "galvus": "vildagliptin",
+    "onglyza": "saxagliptin",
+    "glucophage": "metformin",
+    "actos": "pioglitazone",
+    "amaryl": "glimepiride",
+    "diamicron": "gliclazide",
+    "lantus|toujeo|basaglar": "insulin glargine",
+    "tresiba": "insulin degludec",
+    "flozins?|sglt-?2": "sodium-glucose cotransporter 2 SGLT2 inhibitors",
+    "gliptins?|dpp-?4": "dipeptidyl peptidase-4 DPP-4 inhibitors",
+    "weight loss (?:injections?|jabs?|shots?)|glp-?1": "glucagon-like peptide-1 GLP-1 receptor agonists",
+    "glitazones?": "thiazolidinedione",
+    "(?:irregular|abnormal|uneven|fast) (?:heart ?beats?|heart rhythms?|heart rates?)|palpitations?": "atrial fibrillation arrhythmia",
+    "heart attacks?": "myocardial infarction",
+    "(?:weak|failing) heart|heart (?:is|was) (?:weak|failing)": "heart failure",
+    "(?:the|your|my|their) heart": "cardiovascular",
+    "high blood pressure": "hypertension",
+    "blood vessels?": "vascular endothelial function",
+    "mini-?strokes?": "transient ischaemic attack stroke",
+    "kidneys?": "renal",
+    "bad kidneys?|kidneys? (?:are |is )?failing": "renal impairment chronic kidney disease",
+    "fatty liver|fat in the liver": "non-alcoholic fatty liver disease NAFLD steatosis",
+    "bowel cancer|colon cancer": "colorectal cancer",
+    "stomach problems?|tummy|upset stomach": "gastrointestinal adverse events",
+    "throwing up|feeling sick": "nausea vomiting",
+    "loose stools?|the runs": "diarrhoea",
+    "broken bones?|weak(?:en)? bones?": "bone fracture bone mineral density",
+    "(?:muscle loss|los(?:e|ing) muscle)": "sarcopenia muscle mass",
+    "los(?:e|ing) a (?:limb|leg|foot)": "amputation",
+    "memory|dementia": "cognitive function",
+    "water infections?|bladder infections?": "urinary tract infection",
+    "thrush|yeast infections?": "genital mycotic infection",
+    "nerve (?:damage|pain)": "neuropathy",
+    "eye (?:damage|problems?)": "retinopathy",
+    "coronavirus": "COVID-19",
+    "low blood sugars?|hypos?": "hypoglycaemia hypoglycemia",
+    "high blood sugars?": "hyperglycaemia",
+    "average blood sugar|long-term blood sugar": "HbA1c",
+    "blood sugars?": "glycaemic control glucose",
+    "keto": "ketogenic low-carbohydrate",
+    "roughage|fibre|fiber": "dietary fibre fiber",
+    "vegan|vegetarian": "plant-based diet",
+    "eating patterns?": "dietary patterns dietary approaches",
+    "glycaemic index|glycemic index": "low glycaemic index glycemic index",
+    "work(?:ing)? out": "exercise training",
+    "(?:lifting|weight) (?:heavier |heavy )?(?:weights?|training)": "resistance training",
+    "cardio": "aerobic exercise",
+    "weight loss surgery|stomach stapling|stomach surgery": "bariatric surgery gastric bypass sleeve gastrectomy",
+    "(?:diabetes )?go(?:es)? away|cure[sd]?|revers(?:e|es|ed|ing)": "remission",
+    "come(?:s)? back": "relapse",
+    "elderly|old people|old age|seniors?": "older adults"
+  },
+  "topic_words": "(?:type (?:2|ii|two) |type-2 )?diabetes(?: mellitus)?(?: type (?:2|ii|two))?|t2dm?",
+  "suggestions": [
+    {
+      "when": "",
+      "questions": [
+        "Can lifestyle changes alone lead to remission?",
+        "How much weight can people lose on GLP-1 drugs?",
+        "Which eating pattern is best for lowering HbA1c?"
+      ]
+    },
+    {
+      "when": "metformin|glucophage",
+      "questions": [
+        "Does metformin protect the heart?",
+        "What stomach problems does metformin cause?",
+        "Is metformin a good choice for elderly people?"
+      ]
+    },
+    {
+      "when": "sglt-?2(?: inhibitors?)?|(?:empa|dapa|cana|ertu)gliflozin|flozins?|jardiance|farxiga|forxiga|invokana",
+      "questions": [
+        "Do SGLT2 inhibitors help people whose heart is failing?",
+        "Do SGLT2 inhibitors cause muscle loss?",
+        "Do SGLT2 inhibitors prevent strokes?"
+      ]
+    },
+    {
+      "when": "glp-?1(?: (?:receptor )?agonists?)?|semaglutide|liraglutide|dulaglutide|exenatide|tirzepatide|ozempic|wegovy|mounjaro",
+      "questions": [
+        "How much weight can people lose on GLP-1 drugs?",
+        "Is tirzepatide better than semaglutide for losing weight?",
+        "Which GLP-1 drugs cause the most nausea?"
+      ]
+    },
+    {
+      "when": "dpp-?4(?: inhibitors?)?|gliptins?|(?:sita|lina|saxa|vilda|alo)gliptin|januvia",
+      "questions": [
+        "Are DPP-4 inhibitors safe for the heart?",
+        "Can gliptins be used when kidneys are failing?",
+        "Do DPP-4 inhibitors make fractures more likely?"
+      ]
+    },
+    {
+      "when": "(?:basal |long-acting )?insulins?(?: glargine| degludec)?|lantus|tresiba",
+      "questions": [
+        "Is a once-a-week insulin as good as daily insulin?",
+        "Which long-acting insulin causes fewer low blood sugars, degludec or glargine?",
+        "Can a short course of intensive insulin put early diabetes into remission?"
+      ]
+    },
+    {
+      "when": "sulfonylureas?|gliclazide|pioglitazone|actos",
+      "questions": [
+        "Does gliclazide cause low blood sugar?",
+        "What are the risks of taking pioglitazone?",
+        "Is pioglitazone useful for fatty liver?"
+      ]
+    },
+    {
+      "when": "diets?|food|nutrition|keto|fasting|intermittent fasting",
+      "questions": [
+        "Which eating pattern is best for lowering HbA1c?",
+        "Does a keto diet help control blood sugar?",
+        "Does intermittent fasting work as well as ordinary dieting?"
+      ]
+    },
+    {
+      "when": "exercises?|physical activity",
+      "questions": [
+        "What type of exercise lowers blood sugar the most?",
+        "Is it better to exercise in the morning or the afternoon?",
+        "Does lifting heavier weights improve HbA1c more?"
+      ]
+    },
+    {
+      "when": "remission|weight loss|surgery|(?:bariatric|weight loss|metabolic) surgery",
+      "questions": [
+        "Can weight loss surgery make diabetes go away?",
+        "How often does diabetes come back after gastric bypass?",
+        "Can lifestyle changes alone lead to remission?"
+      ]
+    }
+  ]
+}

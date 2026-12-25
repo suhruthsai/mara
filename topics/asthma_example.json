@@ -1,0 +1,33 @@
+{
+  "question": "Do breathing exercises help with asthma?",
+  "saved": "2026-12-25",
+  "sentence": {
+    "text": "Breathing exercises can improve asthma-related quality of life and lung function measures such as forced vital capacity and maximal inspiratory pressure.",
+    "verdict": "supported",
+    "reason": "",
+    "sources": [
+      "PMC12225870-9"
+    ],
+    "quotes": [
+      {
+        "source": "PMC12225870-9",
+        "text": "Different exercise modalities produced distinct advantages: aerobic exercise (AE) enhanced AQLQ and lung function (FEV1, FVC, PEF); breathing exercises (BE) improved AQLQ, FVC, and maximal inspiratory pressure (PImax); yoga correlated with enhancements in AQLQ, FEV1, and FVC; aquatic exercise resulted in elevated FEV1; and inspiratory muscle training (IMT) facilitated improvements in FEV1, FVC, PEF, and PImax."
+      }
+    ]
+  },
+  "passage": {
+    "id": "PMC12225870-9",
+    "paper_id": "PMC12225870",
+    "section": "Discussion",
+    "text": "This study examined 34 SRs published from 2000 to 2024, encompassing 113–2,280 participants with asthma across diverse age demographics: adults (9 SRs), children (8 SRs), and mixed adult-child populations (17 SRs), with disease severity varying from mild to severe. The results indicate that physical activity correlates with significant enhancements in asthma-related metrics, encompassing the AQLQ, ACQ, FEV1, FVC, PEF, 6MWD, and VO₂max. Different exercise modalities produced distinct advantages: aerobic exercise (AE) enhanced AQLQ and lung function (FEV1, FVC, PEF); breathing exercises (BE) improved AQLQ, FVC, and maximal inspiratory pressure (PImax); yoga correlated with enhancements in AQLQ, FEV1, and FVC; aquatic exercise resulted in elevated FEV1; and inspiratory muscle training (IMT) facilitated improvements in FEV1, FVC, PEF, and PImax. However, despite these favorable results, the overall quality of the evidence continues to be inadequate. The methodological quality of the included SRs was assessed using the AMSTAR 2 tool.",
+    "title": "The effectiveness of physical activity in asthma management: An overview of systematic reviews",
+    "year": 2025,
+    "journal": "PloS one",
+    "url": "https://europepmc.org/article/PMC/PMC12225870",
+    "authors": "Liu W, Feng Z, Song S, Lei S.",
+    "study_type": "Systematic review",
+    "sample_size": null,
+    "grade": 4,
+    "grade_label": "Strong"
+  }
+}

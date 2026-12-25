@@ -1,0 +1,78 @@
+{
+ "questions": 25,
+ "min_similarity": 0.35,
+ "modes": {
+  "keyword": {
+   "hit_rate": 0.48,
+   "mrr": 0.301,
+   "recall": 0.34,
+   "missed": [
+    "Do steroid inhalers stop children growing?",
+    "Can one inhaler be used for both daily treatment and relief?",
+    "Which injection works best for severe asthma?",
+    "Can injections help people come off steroid tablets?",
+    "Does Nucala reduce asthma attacks?",
+    "Is Dupixent safe and effective for asthma?",
+    "What are the side effects of Fasenra?",
+    "Does Tezspire work for uncontrolled asthma?",
+    "Does Xolair keep working over the long term?",
+    "Does Singulair cause side effects in children?",
+    "What harm can long-term steroid tablets do?",
+    "Does losing weight and rehab help overweight people with asthma?",
+    "What helps kids remember to take their preventer?"
+   ]
+  },
+  "semantic": {
+   "hit_rate": 0.76,
+   "mrr": 0.707,
+   "recall": 0.623,
+   "missed": [
+    "Can one inhaler be used for both daily treatment and relief?",
+    "Is a combined steroid and reliever inhaler better than a blue inhaler for mild asthma?",
+    "Does Nucala reduce asthma attacks?",
+    "Does Xolair keep working over the long term?",
+    "What harm can long-term steroid tablets do?",
+    "Does losing weight and rehab help overweight people with asthma?"
+   ]
+  },
+  "hybrid": {
+   "hit_rate": 0.8,
+   "mrr": 0.61,
+   "recall": 0.567,
+   "missed": [
+    "Can one inhaler be used for both daily treatment and relief?",
+    "Does Nucala reduce asthma attacks?",
+    "Does Xolair keep working over the long term?",
+    "What harm can long-term steroid tablets do?",
+    "Does losing weight and rehab help overweight people with asthma?"
+   ]
+  },
+  "hybrid_synonyms": {
+   "hit_rate": 0.96,
+   "mrr": 0.64,
+   "recall": 0.72,
+   "missed": [
+    "Does losing weight and rehab help overweight people with asthma?"
+   ]
+  }
+ },
+ "new_questions": {
+  "questions": 0,
+  "modes": {}
+ },
+ "similarity_answerable": [
+  0.367,
+  0.666,
+  0.813
+ ],
+ "similarity_not_in_papers": [
+  0.219,
+  0.316,
+  0.539
+ ],
+ "similarity_off_topic": [
+  0.065,
+  0.181,
+  0.418
+ ]
+}
